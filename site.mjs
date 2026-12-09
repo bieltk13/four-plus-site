@@ -1,9 +1,11 @@
 import { formatLead, whatsappUrl } from './lead.mjs';
+import './experience.mjs';
+
+if (document.querySelector('[data-builder]')) import('./builder.mjs');
 
 const menu = document.querySelector('.menu-toggle');
 const nav = document.querySelector('#main-nav');
 if (menu && nav) {
-  document.documentElement.classList.add('interactive');
   const setMenu = expanded => {
     menu.setAttribute('aria-expanded', String(expanded));
     nav.classList.toggle('is-open', expanded);
@@ -18,7 +20,7 @@ if (menu && nav) {
       menu.focus();
     }
   });
-  matchMedia('(min-width: 1191px)').addEventListener('change', () => setMenu(false));
+  matchMedia('(min-width: 1201px)').addEventListener('change', () => setMenu(false));
 }
 
 const dialog = document.querySelector('#whatsapp-dialog');
