@@ -213,7 +213,8 @@ details[open]>summary .icon:last-child{transform:rotate(45deg)}
   .footer-grid{gap:1.2rem 1rem}
   .footer-grid>div:first-child{grid-column:1 / -1}
   .floating-contact span{display:none}
-  .floating-contact{width:46px;justify-content:center;padding:0}
+  .floating-contact{width:44px;min-height:44px;justify-content:center;padding:0;top:9px;bottom:auto;right:calc(var(--gutter) + 91px);z-index:6;box-shadow:none}
 }
 @media (max-width:360px){.dialog-options{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
