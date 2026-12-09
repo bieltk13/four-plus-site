@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bieltk13.github.io/four-plus-site/sitemap.xml
