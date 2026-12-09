@@ -28,3 +28,6 @@ body{font-family:Inter,"Segoe UI",system-ui,-apple-system,BlinkMacSystemFont,san
 .service-card-bundle:hover .mini-window{transform:scale(1.02);}
 @keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 @keyframes floatSoft{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+/* V5.3 */
+.marketing-hero img{object-fit:contain;object-position:center}.marketing-cover>img{object-fit:cover;object-position:center}.marketing-cover.mk-presenca>img{object-position:50% 28%}.marketing-cover.mk-performance>img{object-position:80% 26%}.marketing-cover.mk-identidade>img{object-position:12% 76%}.marketing-cover.mk-conteudo>img{object-position:52% 85%}.art-tabs [data-art-pause]{min-width:32px;padding-inline:8px}.service-card-bundle .price{font-size:clamp(1.18rem,1.8vw,1.6rem)}.service-card-bundle .service-visual .mini-window{height:100%;max-height:140px;overflow:hidden}.initial-fallback{max-width:760px;margin:12vh auto;padding:24px}.initial-fallback a{color:var(--gold);text-decoration:underline}.initial-fallback nav{display:flex;gap:18px;flex-wrap:wrap}.initial-fallback h1{font-size:clamp(2rem,5vw,3rem)}@media(max-width:520px){.art-tabs [data-art-pause]{min-width:26px;padding-inline:5px}.art-tabs button{padding-inline:7px}}
